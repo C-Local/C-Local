@@ -4,7 +4,7 @@ I'm a systems admin & developer (IT Support Specialist) at Zero Hour Life Center
 
 ## Serious Background
 
-- Associate's degree in CIT, currently working on a bachelor's in IT
+- Associate's degree in CIT, currently working on a bachelor's in IT, 4.0 GPA across both
 - Five CompTIA certifications
 - Approx. 2 years of experience in current role; teamwork, design, automation, documentation, and debugging daily
 - Continuously expanding knowledge across HTML, CSS, JavaScript, React.js, Next.js, and TypeScript
