@@ -25,6 +25,4 @@ I'm a systems admin & developer (IT Support Specialist) at Zero Hour Life Center
 
 ## Learn More & Contact
 
-[LinkedIn](https://linkedin.com/in/christian-lanier)
-
-[YouTube](https://www.youtube.com/@therealchristianlanier)
+[LinkedIn](https://linkedin.com/in/christian-lanier)  ·  [YouTube](https://www.youtube.com/@therealchristianlanier)
